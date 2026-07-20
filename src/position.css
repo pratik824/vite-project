@@ -1,0 +1,45 @@
+.container{
+    width: 60%;
+    height: 800px;
+    display: flex;
+    justify-content: space-between;
+    
+    flex-wrap: wrap;
+    background-color:blanchedalmond
+    
+}
+
+.red{
+    background-color: red;
+    width: 100px;
+    height: 100px;
+    
+}
+.pink{
+    background-color: pink;
+    width: 100px;
+    height: 100px;
+    
+}
+.yellow{
+    background-color: yellow;
+    width: 100px;
+    height: 100px;
+}
+.purple{
+    background-color: purple;
+    width: 100px;
+    height: 100px;
+}
+.green{
+    background-color: green;
+    width: 100px;
+    height: 100px;
+    
+
+}
+@media(max-width:500px){
+    .container{
+        background-color: royalblue;
+    }
+}

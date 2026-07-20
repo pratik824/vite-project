@@ -1,0 +1,33 @@
+#box{
+    height: 400px;
+    width: 400px;
+    background-color: peru;
+    border: 10px solid black;
+    padding: 20px;
+    box-sizing: content-box ;
+}
+#box1{
+    visibility: hidden;
+}
+#div{
+    font-size: 50px;
+    font-style: normal;
+}
+div > p{
+    background-color: brown;
+}
+div p.sp{
+    background-color: pink
+    ;
+}
+#img{
+    text-align: center;
+    background-image: url("https://thumbs.dreamstime.com/z/beautiful-autumn-scenery-park-beautiful-autumn-scenery-park-outdoor-photography-sunrise-light-101482086.jpg?ct=jpeg");
+    h1{
+        color: aqua;
+    }
+    h2{
+        color: azure;
+    }
+    background-position: center;
+}
